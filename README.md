@@ -18,9 +18,7 @@ This is an ongoing experiment for rediscovering personal expression on the Inter
 
 ├── style.css        # custom styles, responsive tweaks & themes
 
-├── banner7.jpg      # header illustration / banner art
-
-└── README.md        # you are here!
+└── banner7.jpg      # header illustration / banner art
 
 I used AI mostly to verify my codes and also let it help me in certain parts of the code that didnt print/have any output. In some cases I used it to provide me with ideas when I was out of them so I could make the website better
 
