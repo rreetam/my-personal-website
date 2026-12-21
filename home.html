@@ -4,41 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>bloodlluxe</title>
-    <link rel="stylesheet" href="style.css?v=12">
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="icon" type="image/png" href="fav.webp">
+    <link rel="stylesheet" href="style.css?v=14">
   </head>
   
   <body>
-    <header class="reet">
-      <div class="header-ribbon">
-        <div class="header-art-wrapper">
-          <img src="banner7.jpg" alt="Site Header" class="popout-banner-img">
+    <header class="site-header">
+      <div class="header-box">
+        <div class="header-inner">
+          <span class="star-accent">✦</span>
+          <h1 class="site-title">reet.org</h1>
+          <span class="star-accent">✦</span>
         </div>
+        <span class="light-mode-toggle" id="theme-toggle" role="button" tabindex="0">light mode</span>
       </div>
-      <h1 class="banner-title">reet.org</h1>
     </header>
-    <div class="marquee-bar" role="region" aria-label="Site updates">
-          <div class="marquee-track">
-            <div class="marquee-content">
-              <span class="marquee-divider" aria-hidden="true">✦</span>
-              <span class="marquee-item">welcome to reet.org — feel free to look around!</span>
-              <span class="marquee-divider" aria-hidden="true">✦</span>
-              <span class="marquee-item">this website is hosted on neocities. also, this website is being showcased for the hackclub crescent!</span>
-              <span class="marquee-divider">✦</span>
-              <span class="marquee-item">welcome to reet.org — feel free to look around!</span>
-              <span class="marquee-divider">✦</span>
-            </div>
-          </div>
-    </div>
+
     <main class="page-layout">
       <aside class="sidebar">
+      <div class="sidebar-bio-card">
+        <div class="sidebar-bio-header">
+          <span class="bio-star">✦</span> about me
+        </div>
+        <div class="sidebar-bio-body">
+          <p class="bio-text">
+            <strong>reet</strong> is an indie programmer, musician and game developer.
+          </p>
+  
+          <div class="bio-meta">
+            <span class="bio-pill">he/him</span>
+            <span class="bio-dot">•</span>
+            <span class="bio-handle">@bloodlluxe</span>
+          </div>
+        </div>
+      </div>
         <section class="about-me">
         <nav class="side-nav social-nav" aria-label="Find me online">
           <h2>find me online</h2>
           <a href="https://www.instagram.com/bloodlluxe/" target="_blank" rel="noopener noreferrer">
             Instagram
           </a>
-          <a href="https://x.com/reet4m" target="_blank" rel="noopener noreferrer">
+          <a href="https://x.com/bloodlluxe" target="_blank" rel="noopener noreferrer">
             Twitter / X
           </a>
           <a href="https://open.spotify.com/user/31np6dvu2vmd3aywca5xj6w6wika?si=43d6aa7183b84092" target="_blank" rel="noopener noreferrer">
@@ -49,39 +55,26 @@
 
         <nav class="side-nav" aria-label="Page sections">
           <h2>on this page</h2>
-          <a href="#about">About me</a>
+          <a href="#about">bloodlluxe</a>
           <a href="#likes">Things I love</a>
-          <a href="#contact">Contact</a>
+          <a href="#updates-list">site updates</a>
         </nav>
-        
-        <section class="currently-card">
-          <h2 class="currently-heading">lately into</h2>
-        
-          <div class="currently-content">
-        
-            <ul class="currently-list">
-              <li>
-                <span class="currently-label">LISTENING</span>
-                <a href="https://open.spotify.com/album/4T7qu6MdxoGjzZPErRWgsO?si=JT7WFqhUQHCXjR1uBcXirQ">HALO</a>
-              </li>
-              <li>
-                <span class="currently-label">PLAYING</span>
-                <span>Catherine Classic</span>
-              </li>
-            </ul>
-        
-            <p class="currently-footer">little updates from my corner of the web</p>
-          </div>
-        </section>
+        <div class="stamps">
+          <img src="cat.gif" alt="stamp">
+          <img src="pc.gif" alt="stamp">
+          <img src="best_viewed_with_eyes.gif" alt="stamp">
+          <img src="sk.gif" alt="stamp">
+        </div>
       </aside>
-
+      
+      
       <div class="main-column">
         <article class="foreground-panel">
           <div class="panel-heading">announcements</div>
           <div class="panel-content">
             <section id="about">
                <div class="about-intro">
-                 <p>currently working to build an AI assisstant for myself using python. my first time learning and doing this all by myself, wish me luck!</p>
+                 <p>currently working on a personal AI assisstant using python. my first time learning and doing this all by myself, wish me luck!</p>
                </div>
             </section>
           </div>
@@ -90,12 +83,8 @@
           <div class="panel-content">
             <section id="about">
                <div class="about-intro">
-                 <img class="about-profile-picture" src="pfp.jpg" alt="reets pfp">
-                 <p>hi, i'm reet and i'm currently a high school student who's into tech stuff. i'm still working on this website as i want it to be all about myself, and i hope i'll be able to make it better than it ever could be!</p>
-               </div>
-               <div class="about-facts">
-                 <p><strong>PRONOUNS</strong><span>he/him</span></p>
-                 <p><strong>LEARNING</strong><span>Python</span></p>
+                 <img class="about-profile-picture" src="pfp2.jpg" alt="reets pfp">
+                 <p>hello there, welcome to the official website of bloodlluxe. i'm reet, a high school student who's greatly into tech stuff. this website is just my online identity. i love coding and being able to explore a lot of ideas and styles to go through.</p>
                </div>
                <p>thanks for stopping by at my page, have fun!</p>
             </section>
@@ -120,6 +109,14 @@
         <section class="updates-panel" id="updates" aria-labelledby="updates-heading">
           <h2 class="updates-heading" id="updates-heading">site updates</h2>
           <div class="updates-list" style="max-height: 180px; overflow-y: auto; padding-right: 8px;">
+            <article class="update-post">
+              <div class="update-date">
+                <span aria-hidden="true">★</span>
+                <time datetime="2026-11-03">12/20/2026</time>
+              </div>
+              <p>changed the whole theme and design of the website because i was bored</p>
+            </article>
+            
             <article class="update-post">
               <div class="update-date">
                 <span aria-hidden="true">★</span>
@@ -161,13 +158,33 @@
       </div>
     </main>
     <footer class="site-footer">
-      <div class="stamps-container">
-        <img src="best_viewed_with_eyes.gif" alt="stamp1" class="stamp-img">
-        <img src="portal2.gif" alt="stamp2" class="stamp-img">
-      </div>
       <div class="footer-bar">
         <p>made with ❤️ by reet | hosted on neocities</p>
       </div>
     </footer>
   </body>
+  <script>
+    const toggleBtn = document.getElementById("theme-toggle");
+  
+    // Remember the user's choice across page reloads
+    if (localStorage.getItem("theme") === "light") {
+      document.body.classList.add("light-mode");
+      toggleBtn.textContent = "dark mode";
+    }
+  
+    function toggleTheme() {
+      document.body.classList.toggle("light-mode");
+      const isLight = document.body.classList.contains("light-mode");
+      toggleBtn.textContent = isLight ? "dark mode" : "light mode";
+      localStorage.setItem("theme", isLight ? "light" : "dark");
+    }
+  
+    toggleBtn.addEventListener("click", toggleTheme);
+    toggleBtn.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleTheme();
+      }
+    });
+  </script>
 </html>
