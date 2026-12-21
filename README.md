@@ -2,9 +2,10 @@
 
 This is an ongoing experiment for rediscovering personal expression on the Internet, inspired by my own design. I tried my best to add an indie design and cool features, and I'll keep updating it in the future.
 
-<img width="1366" height="680" alt="{3AA8F9DC-CC27-4267-954A-AE70215A9CE9}" src="https://github.com/user-attachments/assets/e2f8c258-783b-4fc8-ba75-3b6229acc698" />
+<img width="1366" height="685" alt="{6EF8816E-E988-4D04-A591-0E32913BA0F5}" src="https://github.com/user-attachments/assets/db80a75b-69e0-44b5-9462-0c4ceb57b45a" />
 
-<img width="1366" height="683" alt="{53E05898-79C0-48E9-8645-66DB1511ECED}" src="https://github.com/user-attachments/assets/0619b13b-5fa2-4232-b335-f4d121c6308f" />
+<img width="1366" height="682" alt="{48DF6A7A-C833-4D29-AD6D-2A13CEDE7B3D}" src="https://github.com/user-attachments/assets/afeacf84-57f2-4773-aac9-c3f9f722ca0d" />
+
 
 
 ## Built with
