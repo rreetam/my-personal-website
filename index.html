@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>welcome</title>
+    <link rel="icon" type="image/png" href="fav.webp">
     <style>
       * {
         box-sizing: border-box;
@@ -12,12 +13,14 @@
       body {
         margin: 0;
         min-height: 100vh;
-        background-color: #0b0b12;
-        background-image: url("https://files.catbox.moe/3c1025.gif");
+        background-color: #111111;
+        background-image: url("stars-bg.gif");
         background-repeat: repeat;
         background-attachment: fixed;
-        color: #d1d1d6;
-        font-family: Arial, sans-serif;
+        color: #d4d4d8;
+        font-family: "Courier New", Courier, monospace;
+        font-size: 14px;
+        line-height: 1.5;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -25,79 +28,240 @@
       }
 
       .splash-card {
-        background: #25242c;
-        border: 6px solid #484650;
-        border-radius: 14px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-        padding: 28px 24px;
-        text-align: center;
+        position: relative;
+        background-color: #0d0d0d;
+        border: 1px dashed rgba(255, 255, 255, 0.35);
+        outline: 1px dotted rgba(255, 255, 255, 0.2);
+        outline-offset: 4px;
         max-width: 380px;
         width: 100%;
+        text-align: center;
       }
 
-      .splash-card h1 {
-        margin: 0 0 10px;
-        font-size: 2rem;
-        color: #f5f3f8;
-        font-family: 'Bree Serif', serif, Arial;
-        letter-spacing: 0.04em;
+      /* Decorative corner dots */
+      .splash-card::before,
+      .splash-card::after {
+        content: "";
+        position: absolute;
+        width: 3px;
+        height: 3px;
+        background-color: rgba(255, 255, 255, 0.35);
+        z-index: 2;
+      }
+      .splash-card::before { top: 3px; left: 3px; }
+      .splash-card::after { top: 3px; right: 3px; }
+
+      .splash-header {
+        margin: 0;
+        padding: 14px 20px;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.25);
+        background-color: #121212;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .splash-header h1 {
+        margin: 0;
+        font-size: 1.45rem;
+        font-weight: normal;
+        color: #e4e4e4;
+        letter-spacing: 3px;
+      }
+
+      .star-accent {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.45);
+      }
+
+      .splash-body {
+        padding: 24px 22px 20px;
       }
 
       .splash-tagline {
         margin: 0 0 20px;
         font-size: 0.85rem;
-        color: #aaa8b5;
+        color: #9a9a9e;
+      }
+
+      .flower-stage {
+        position: relative;
+        width: 220px;
+        height: 234px;
+        margin: 0 auto 28px;
       }
 
       .splash-graphic {
         display: block;
-        margin: 0 auto 24px;
-        max-height: 120px;
-        width: auto;
-        border-radius: 8px;
-        image-rendering: pixelated;
+        margin: 0;
+        width: 220px;
+        height: 220px;
+        object-fit: contain;
+        object-position: center bottom;
+        transform: translateY(26px);
       }
 
       .enter-btn {
         display: inline-block;
-        padding: 12px 30px;
-        background-color: #696772;
-        color: #ffffff;
+        padding: 10px 24px;
+        background-color: transparent;
+        color: #e4e4e4;
         text-decoration: none;
-        font-weight: bold;
-        font-size: 1rem;
-        border-radius: 8px;
-        border: 2px solid #85838f;
-        transition: transform 0.15s ease, background-color 0.15s ease;
+        font-family: "Courier New", Courier, monospace;
+        font-size: 0.95rem;
+        letter-spacing: 1.5px;
+        border: 1px dashed rgba(255, 255, 255, 0.45);
+        transition: background-color 0.15s ease, color 0.15s ease;
       }
 
-      .enter-btn:hover {
-        background-color: #ff9cad;
-        color: #292832;
-        border-color: #ff9cad;
-        transform: translateY(-2px);
+      .enter-btn:hover,
+      .enter-btn:focus-visible {
+        background-color: #1a1a1a;
+        color: #ffffff;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .splash-footer {
+        padding: 10px 16px;
+        border-top: 1px dashed rgba(255, 255, 255, 0.2);
+        background-color: #121212;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.7rem;
+        color: #666;
       }
 
       .splash-warning {
-        margin-top: 18px;
-        margin-bottom: 0;
-        font-size: 0.72rem;
-        color: #85838f;
+        margin: 0;
+      }
+
+      .light-mode-toggle {
+        cursor: pointer;
+        user-select: none;
+        transition: color 0.15s ease;
+      }
+
+      .light-mode-toggle:hover {
+        color: #e4e4e4;
+        text-decoration: underline;
+      }
+
+      /* Light mode sync */
+      body.light-mode {
+        background-color: #f7f7f5;
+        background-image: none;
+        color: #222226;
+      }
+
+      body.light-mode::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("stars-bg.gif");
+        background-repeat: repeat;
+        filter: invert(1) opacity(0.35);
+        z-index: -1;
+        pointer-events: none;
+      }
+
+      body.light-mode .splash-card {
+        background-color: #ffffff;
+        border-color: rgba(0, 0, 0, 0.45);
+        outline-color: rgba(0, 0, 0, 0.2);
+      }
+
+      body.light-mode .splash-card::before,
+      body.light-mode .splash-card::after {
+        background-color: rgba(0, 0, 0, 0.4);
+      }
+
+      body.light-mode .splash-header,
+      body.light-mode .splash-footer {
+        background-color: #f0f0f0;
+        border-color: rgba(0, 0, 0, 0.22);
+      }
+
+      body.light-mode .splash-header h1,
+      body.light-mode .enter-btn {
+        color: #1a1a1d;
+      }
+
+      body.light-mode .star-accent {
+        color: rgba(0, 0, 0, 0.45);
+      }
+
+      body.light-mode .splash-tagline {
+        color: #555;
+      }
+
+      body.light-mode .splash-graphic {
+        filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.15));
+      }
+
+      body.light-mode .enter-btn {
+        border-color: rgba(0, 0, 0, 0.45);
+      }
+
+      body.light-mode .enter-btn:hover,
+      body.light-mode .enter-btn:focus-visible {
+        background-color: #e4e4e4;
+        color: #000;
+      }
+
+      body.light-mode .light-mode-toggle:hover {
+        color: #111;
       }
     </style>
   </head>
   <body>
 
     <main class="splash-card">
-      <h1>reet.org</h1>
-      <p class="splash-tagline">a personal corner on the web ✦</p>
+      <header class="splash-header">
+        <span class="star-accent">✦</span>
+        <h1>reet.org</h1>
+        <span class="star-accent">✦</span>
+      </header>
 
-      <img src="pfp.jpg" alt="reet graphic" class="splash-graphic">
+      <div class="splash-body">
+        <p class="splash-tagline">a personal corner on the web</p>
+        <div class="flower-stage">
+          <img src="redlily-no-stem.png" alt="Red spider lily" class="splash-graphic">
+        </div>
+        <a href="home.html" class="enter-btn">[ enter site ]</a>
+      </div>
 
-      <a href="home.html" class="enter-btn">[ enter site ]</a>
-
-      <p class="splash-warning">best viewed on desktop</p>
+      <footer class="splash-footer">
+        <p class="splash-warning">best viewed on desktop</p>
+        <span class="light-mode-toggle" id="theme-toggle" role="button" tabindex="0">light mode</span>
+      </footer>
     </main>
+
+    <script>
+      const toggleBtn = document.getElementById("theme-toggle");
+
+      if (localStorage.getItem("theme") === "light") {
+        document.body.classList.add("light-mode");
+        toggleBtn.textContent = "dark mode";
+      }
+
+      function toggleTheme() {
+        document.body.classList.toggle("light-mode");
+        const isLight = document.body.classList.contains("light-mode");
+        toggleBtn.textContent = isLight ? "dark mode" : "light mode";
+        localStorage.setItem("theme", isLight ? "light" : "dark");
+      }
+
+      toggleBtn.addEventListener("click", toggleTheme);
+      toggleBtn.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggleTheme();
+        }
+      });
+    </script>
 
   </body>
 </html>
