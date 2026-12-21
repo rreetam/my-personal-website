@@ -9,7 +9,7 @@ This is an ongoing experiment for rediscovering personal expression on the Inter
 
 
 ## Built with
-- Markup & Styling: Vanilla HTML5 & CSS3 (clean, zero bulky front-end frameworks).
+- Markup & Styling: HTML5, CSS3 and Javascript.
 - Hosting: Neocities (Static site hosting).
 
 ## Project Structure
